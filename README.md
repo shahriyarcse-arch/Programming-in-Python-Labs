@@ -37,4 +37,14 @@ Programming-in-Python-Labs/
 └── Lab-5/
     ├── resources.py
     └── marks.py
+├── Lab-7/
+│   ├── Lab_07.ipynb
+│   └── student_spending Dataset.csv
+├── Lab-8/
+│   ├── Lab_08.ipynb
+│   └── student_spending Dataset.csv
+└── Lab-9/
+    ├── Lab_09.ipynb
+    ├── student_spending Dataset.csv
+    └── student_spending_preprocessed.csv
 ```
